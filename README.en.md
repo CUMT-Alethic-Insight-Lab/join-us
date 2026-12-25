@@ -1,27 +1,20 @@
 # Join CUMT Alethic Insight Lab
 
+**Application dates are pending.** Check the recruitment notice for this round before applying or downloading an installer. GitHub’s “Source code (zip)” contains source files, not the candidate installer.
+
+Start with the [recruitment process](docs/en/process.md) and [preparation guide](docs/en/preparation.md). Questions? [Email us](mailto:contact@alethicinsight.org).
+
 CUMT Alethic Insight Lab welcomes students interested in AI research, engineering, open-source collaboration, and long-term learning.
-
-## Two Products
-
-- **Recruitment exam:** [current exam-server repository](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) and the candidate [recruitment-exam-kit](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit); the kit name stays unchanged.
-- **Internal member and organization platform:** [alethicinsight-member-platform](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform) contains member workflows, organization API and a single CLI/MCP infra package. This is an independent internal product, not an exam extension or candidate-kit dependency.
 
 ## Recruitment Process
 
-Our general process is:
+The usual steps are an application form, a machine test and an interview.
 
-```text
-application form + machine test + interview
-```
-
-See [Process](docs/en/process.md).
+The [Fall 2026 questions](https://github.com/CUMT-Alethic-Insight-Lab/question-bank) are public examples from a past exam. This round may differ.
 
 ## Preparation
 
 You do not need to know everything before applying. We care about learning ability, technical honesty, collaboration, and the ability to reason about your own work.
-
-See [Preparation](docs/en/preparation.md).
 
 ## AI Assistance
 
@@ -29,15 +22,15 @@ AI assistance is allowed, but it must be disclosed and verified.
 
 See [AI Assistance Policy](docs/en/ai-assistance-policy.md).
 
-## Machine Test, in the Open
+## Before You Submit
 
-The machine test runs on our open-source platform. The session-cleaning code — what is collected from your AI sessions and how private information is removed before review — is public and auditable.
+The session cleaner removes reasoning traces and the contents of tool outputs. Your messages and the assistant’s replies can still contain personal information or secret keys. Before submitting, check the preview for each question and review the contents of any attachments you select. Attachments are sent separately from the session text.
 
-- Platform source code: [recruitment-exam-platform](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform)
-- Session cleaning: [`cleaner.py`](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/blob/main/cleaner.py)
-- Downloads: [Releases](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/releases)
+## Source Code
 
-Only cleaned session records are uploaded — keys, personal files, and unrelated content are removed locally before upload.
+[Exam server](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) · [Candidate kit source](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit) · [Session cleaner](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/blob/main/cleaner.py)
+
+The [internal member platform](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform) has its own source repository. Candidates do not need to install it.
 
 ## After You Join
 
@@ -45,11 +38,4 @@ In-depth onboarding lives in [open-onboarding](https://github.com/CUMT-Alethic-I
 
 ## Sensitive Materials
 
-This public repository must not contain real recruitment questions, past machine test problems, interview questions, scoring rubrics, candidate evaluations, or internal review notes.
-
-Contact: contact@alethicinsight.org
-
-
-## Maintainer Update
-
-2026-11-17: With explicit user authorization, the exam repository was restored from `alethicinsight-platform` to `recruitment-exam-platform`; GitHub retains the old URL redirect. Its root `server/` runs only the exam, but `main` still contains the member copy pending [PR #7](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform/pull/7); source deduplication is not complete. The kit name is unchanged. No PR merge, deployment, or data migration is included.
+Keep exam and interview questions, scoring rubrics, candidate evaluations and internal review notes out of this repository.

@@ -2,40 +2,40 @@
 
 [English](README.en.md) | [简体中文](README.zh-CN.md)
 
-The single entry point for joining the lab: recruitment process, transparent machine-test platform, and post-join onboarding.
+**Application dates are pending.** Check the recruitment notice for this round before applying or downloading an installer. GitHub’s “Source code (zip)” contains source files, not the candidate installer.
 
-新成员招新总入口：招新流程、透明公开的机试平台、加入后的深入上手路径。
+**报名开放时间待公布。** 请按本届招新公告报名并获取机试安装包。GitHub 上的 “Source code (zip)” 是源码压缩包，不能用作考生安装包。
 
-## Two Products / 两个产品
+Start with the [recruitment process](docs/en/process.md) and [preparation guide](docs/en/preparation.md). Questions? [Email us](mailto:contact@alethicinsight.org).
 
-| Product 产品 | Entry and boundary 入口与边界 |
-| --- | --- |
-| Recruitment exam 招新考试 | [Exam server source / 考试服务端当前源码仓](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) + [recruitment-exam-kit](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit) candidate kit; the kit name stays unchanged. 套件名称不变。 |
-| Internal member and organization platform 内部成员与组织平台 | [alethicinsight-member-platform](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform): member workflows, organization API and a single CLI/MCP infra package. 成员事务、组织 API 及同包 CLI/MCP 属于独立内部产品，不是考试增量或考生套件依赖。 |
+现在可以先了解[招新流程](docs/zh-CN/process.md)，阅读[准备建议](docs/zh-CN/preparation.md)。如有疑问，请[邮件联系](mailto:contact@alethicinsight.org)。
 
 ## How to Join / 如何加入
 
-| Step | Links |
+| Topic | Details |
 | --- | --- |
-| Recruitment process 招新流程 | [Process](docs/en/process.md) / [招新流程](docs/zh-CN/process.md) |
-| Preparation guide 准备建议 | [Preparation](docs/en/preparation.md) / [准备建议](docs/zh-CN/preparation.md) |
+| Typical steps 通常流程 | Application form → machine test → interview / 申请表 → 机试 → 面试 |
 | AI assistance policy AI 辅助规则 | [AI Assistance](docs/en/ai-assistance-policy.md) / [AI 辅助使用规则](docs/zh-CN/ai-assistance-policy.md) |
 
-## Machine Test, in the Open / 机试环节透明化
+The [Fall 2026 questions](https://github.com/CUMT-Alethic-Insight-Lab/question-bank) are public examples from a past exam. This round may differ.
 
-The machine test runs on our open-source platform. The session-cleaning code — what is collected from your AI sessions and how private information is removed before review — is public and auditable.
+[2026 年秋招机试题](https://github.com/CUMT-Alethic-Insight-Lab/question-bank)已公开，仅供了解往届题型。本届题目以当届安排为准。
 
-机试使用我们开源的招新平台。会话清洗代码——从你的 AI 会话中收集什么、评审前如何去除隐私信息——完全公开、可审查。
+## Before You Submit / 机试提交前
 
-| Resource | Link |
-| --- | --- |
-| Platform source code 平台源码 | [recruitment-exam-platform](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) |
-| Session cleaning 会话清洗 | [`cleaner.py`](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/blob/main/cleaner.py) |
-| Downloads 下载 | [Releases](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/releases) |
+The session cleaner removes reasoning traces and the contents of tool outputs. Your messages and the assistant’s replies can still contain personal information or secret keys. Before submitting, check the preview for each question and review the contents of any attachments you select. Attachments are sent separately from the session text.
 
-Only cleaned session records are uploaded — keys, personal files, and unrelated content are removed locally before upload. Questions are welcome via Issues in the platform repository.
+系统会清理会话中的思考过程和工具输出正文。你和助手的文字仍可能包含个人信息或密钥。提交前请逐题检查会话预览，并核对所选附件的内容。附件与会话文本分开上传。
 
-我们只上传清洗后的会话记录——密钥、个人文件与无关内容在上传前已于本地去除。如有疑问，欢迎在平台仓库提 Issue。
+## Source Code / 源码查阅
+
+[Exam server](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) · [Candidate kit source](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit) · [Session cleaner](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/blob/main/cleaner.py)
+
+[考试服务端](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) · [考生套件源码](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit) · [会话清洗代码](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit/blob/main/cleaner.py)
+
+The [internal member platform](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform) has its own source repository. Candidates do not need to install it.
+
+[内部成员平台](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform)与考试服务端已分仓维护，考生无需安装成员平台。
 
 ## After You Join / 加入之后
 
@@ -44,18 +44,8 @@ Only cleaned session records are uploaded — keys, personal files, and unrelate
 | In-depth onboarding 深入上手 | [open-onboarding](https://github.com/CUMT-Alethic-Insight-Lab/open-onboarding) |
 | Contribution practice 贡献练手 | [contribution-playground](https://github.com/CUMT-Alethic-Insight-Lab/contribution-playground) |
 
-## What This Repository Does Not Contain / 本仓库不包含
+## Sensitive Materials / 敏感材料
 
-Real recruitment questions, past machine-test problems, interview questions, scoring rubrics, candidate evaluations, or internal review notes.
+Keep exam and interview questions, scoring rubrics, candidate evaluations and internal review notes out of this repository.
 
-真实招新题、往届机试题、面试题、评分标准、候选人评价或内部评审记录。
-
-## Contact / 联系
-
-contact@alethicinsight.org
-
-## Maintainer Update / 维护记录
-
-2026-11-17: With explicit user authorization, the exam repository was restored from `alethicinsight-platform` to `recruitment-exam-platform`; GitHub retains the old URL redirect. Its root `server/` runs only the exam, but `main` still contains the member copy pending [PR #7](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform/pull/7); source deduplication is not complete. The kit name is unchanged. No PR merge, deployment, or data migration is included.
-
-2026-11-17 追加：经用户明确授权，考试仓从 `alethicinsight-platform` 恢复为 `recruitment-exam-platform`，GitHub 保留旧 URL 重定向。根 `server/` 仅运行考试，但 `main` 仍有待 PR #7 移除的成员副本，不能宣称已完成源码去重。套件名称不变；本次不合并 PR、不部署、不迁移数据。
+请勿在本仓库提交机试题、面试题、评分标准、候选人评价或内部评审记录。
